@@ -52,6 +52,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 </script><style>
 .story-main.intake-main{max-width:850px}.intake-main .story-intro{margin-bottom:24px}.intake-main h1{color:#92772d;width:fit-content}.intake-main .story-lead{margin-bottom:0}
+.intake-main .story-lead.intake-receipt{font-size:clamp(9.5px,1.25vw,12.5px);margin-bottom:24px}
 .intake-note{line-height:1.6;margin:0 0 22px;padding:14px 16px;border:1px solid #ded8c9;border-radius:8px;background:#faf8f1}
 .intake-form{display:grid;gap:20px}.intake-form fieldset{display:grid;gap:16px;min-inline-size:0;margin:0;padding:18px clamp(12px,4vw,24px) 22px;border:1px solid #ded8c9;border-radius:8px;background:#fffdf8}
 .intake-form legend{padding:0 8px;font:400 1.3rem Georgia,serif}.intake-field{display:grid;gap:6px}.intake-field label{font-weight:600}.intake-field span,.intake-form small{font-weight:400;color:#52695f}
@@ -808,7 +809,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <template id="intake-sent">
   <header class="story-intro">
     <h1 tabindex="-1">Thank you</h1>
-    <p class="story-lead">Your intake request was sent. If you shared a safe way to reach you, we’ll use it to follow up.</p>
+    <p class="story-lead intake-receipt">Your intake request was sent. If you shared a safe way to reach you, we’ll use it to follow up.</p>
     <a class="gold-inline-link" href="https://www.allyspan.org/">Back to Allyspan</a>
   </header>
 </template>
